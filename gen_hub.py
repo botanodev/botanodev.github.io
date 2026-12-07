@@ -148,7 +148,7 @@ APPS = [
     },
     {
         "play": "com.botano.tripcart",
-        "ios": None,
+        "ios": "https://apps.apple.com/app/id6836861959",
         "privacy": ("/tripcart/privacy-zh.html", "/tripcart/privacy-en.html"),
         "name": {
             "zh": ("出國購物計算機", "TripCart"),
